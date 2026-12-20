@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.pt
+*.h5
+*.keras
+data/
+model/
+.DS_Store
+secrets.h

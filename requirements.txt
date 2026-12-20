@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+numpy
+mediapipe
+tensorflow
+scikit-learn
+pywin32; sys_platform == "win32"
