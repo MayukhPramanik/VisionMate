@@ -6,7 +6,7 @@ VisionMate is a low-cost wearable (glasses, cap and shoe) that combines real-tim
 
 | Glasses | Cap | Shoe |
 |---|---|---|
-| ![glasses](docs/images/glasses.jpg) | ![cap](docs/images/cap.jpg) | ![shoe](docs/images/shoe.jpg) |
+| ![glasses](docs/glasses.jpg) | ![cap](docs/cap.jpg) | ![shoe](docs/shoe.jpg) |
 
 ## Features
 - **Object detection with voice** - YOLOv8n via webcam; speaks the object, direction and distance level (for example "chair on your left, close"). Screen and voice use the same stabilised state.
